@@ -1,4 +1,4 @@
-REST api using:
+REST Api using:
 
 - .Net Core
 - Clean Architecture
