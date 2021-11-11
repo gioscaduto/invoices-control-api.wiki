@@ -1,4 +1,4 @@
-Api REST using:
+REST api using:
 
 - .Net Core
 - Clean Architecture
